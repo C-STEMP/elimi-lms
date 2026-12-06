@@ -140,7 +140,7 @@ export const FloatingStickersSection: React.FC = () => {
       className="w-full pt-16 sm:pt-24 pb-16 sm:pb-24 bg-white select-none overflow-hidden"
     >
       <div className="mx-auto px-4 sm:px-6 lg:px-8 xl:px-16">
-        <div className="relative rounded-t-[340px] sm:rounded-t-[540px] md:rounded-t-[680px] border-t border-x border-neutral-200/90 bg-[#fafafa]/70 overflow-hidden pt-20 sm:pt-28 md:pt-36 pb-16 sm:pb-24 px-4 sm:px-8">
+        <div className="relative rounded-t-[180px] sm:rounded-t-[540px] md:rounded-t-[680px] border-t border-x border-neutral-200/90 bg-[#fafafa]/70 overflow-hidden pt-16 sm:pt-28 md:pt-36 pb-12 sm:pb-24 px-5 sm:px-8">
           <div
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(#d1d5db_1.7px,transparent_1.7px)] bg-size-[24px_24px] opacity-75"
             style={{
@@ -150,83 +150,89 @@ export const FloatingStickersSection: React.FC = () => {
             }}
           />
 
-          <div className="relative max-w-3xl mx-auto py-12 sm:py-16 text-center">
-            <div className="absolute -top-3 sm:-top-5 left-2 sm:left-10 rounded-full bg-[#1d61f2] text-white px-5 sm:px-6 py-1.5 sm:py-2 text-xs sm:text-base font-bold shadow-md transform -rotate-6 select-none z-10">
-              Calm
+          <div className="relative max-w-3xl mx-auto py-4 md:py-16 text-center">
+            {/* Top floating stickers (inline wrapped row on mobile, absolute on md+) */}
+            <div className="flex flex-wrap items-center justify-center gap-2.5 mb-7 md:contents">
+              <div className="md:absolute md:-top-5 md:left-10 rounded-full bg-[#1d61f2] text-white px-4 md:px-6 py-1.5 md:py-2 text-xs md:text-base font-bold shadow-md transform -rotate-6 select-none z-10">
+                Calm
+              </div>
+
+              <div className="md:absolute md:-top-7 md:left-[39%] rounded-full bg-white border border-neutral-200/90 text-neutral-800 px-3.5 md:px-4 py-1 text-[11px] md:text-xs font-semibold shadow-xs select-none z-10">
+                Real progress
+              </div>
+
+              <div className="md:absolute md:-top-4 md:right-10 rounded-full bg-[#f59e0b] text-white px-4 md:px-6 py-1.5 md:py-2 text-xs md:text-base font-bold shadow-md transform rotate-6 select-none z-10">
+                Motivated
+              </div>
             </div>
 
-            <div className="absolute -top-5 sm:-top-7 left-[36%] sm:left-[39%] rounded-full bg-white border border-neutral-200/90 text-neutral-800 px-3.5 sm:px-4 py-1 text-[11px] sm:text-xs font-semibold shadow-xs select-none z-10">
-              Real progress
-            </div>
-
-            <div className="absolute -top-3 sm:-top-4 right-2 sm:right-10 rounded-full bg-[#f59e0b] text-white px-5 sm:px-6 py-1.5 sm:py-2 text-xs sm:text-base font-bold shadow-md transform rotate-6 select-none z-10">
-              Motivated
-            </div>
-
-            <div className="absolute top-[46%] left-0 sm:left-6 -translate-y-1/2 h-11 w-11 sm:h-13 sm:w-13 rounded-full bg-[#0ea569] text-white flex items-center justify-center shadow-lg transform -rotate-12 select-none z-10">
-              <svg
-                viewBox="0 0 24 24"
-                className="w-6 h-6 sm:w-7 sm:h-7 text-white fill-none stroke-current stroke-3 stroke-linecap-round stroke-linejoin-round"
-              >
-                <polyline points="20 6 9 17 4 12" />
-              </svg>
-            </div>
-
-            <div className="absolute top-[56%] right-0 sm:right-6 -translate-y-1/2 h-13 w-13 sm:h-16 sm:w-16 rounded-full bg-[#1d61f2] text-white flex items-center justify-center shadow-lg transform rotate-6 select-none z-10">
-              <svg
-                viewBox="0 0 24 24"
-                className="w-7 h-7 sm:w-8 sm:h-8 text-white fill-none stroke-current stroke-2 stroke-linecap-round stroke-linejoin-round"
-              >
-                <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2z" />
-                <line x1="12" y1="2" x2="12" y2="4" strokeWidth="2.5" />
-                <line x1="12" y1="20" x2="12" y2="22" strokeWidth="2.5" />
-                <line
-                  x1="4.93"
-                  y1="4.93"
-                  x2="6.34"
-                  y2="6.34"
-                  strokeWidth="2.5"
-                />
-                <line
-                  x1="17.66"
-                  y1="17.66"
-                  x2="19.07"
-                  y2="19.07"
-                  strokeWidth="2.5"
-                />
-                <line x1="2" y1="12" x2="4" y2="12" strokeWidth="2.5" />
-                <line x1="20" y1="12" x2="22" y2="12" strokeWidth="2.5" />
-                <line
-                  x1="6.34"
-                  y1="17.66"
-                  x2="4.93"
-                  y2="19.07"
-                  strokeWidth="2.5"
-                />
-                <line
-                  x1="19.07"
-                  y1="4.93"
-                  x2="17.66"
-                  y2="6.34"
-                  strokeWidth="2.5"
-                />
-              </svg>
-            </div>
-
-            <div className="absolute -bottom-4 sm:-bottom-6 left-4 sm:left-14 rounded-full bg-white border border-neutral-200/90 text-neutral-800 px-4 sm:px-5 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold shadow-sm transform -rotate-3 select-none z-10">
-              Growth oriented
-            </div>
-
-            <div className="absolute -bottom-5 sm:-bottom-7 right-6 sm:right-20 rounded-full bg-[#0ea569] text-white px-5 sm:px-7 py-2 sm:py-2.5 text-xs sm:text-sm font-bold shadow-md select-none z-10">
-              Focused sessions
-            </div>
-
-            <h2 className="text-3xl sm:text-5xl lg:text-[56px] font-black text-[#111827] tracking-tight leading-[1.08] text-center px-4">
-              From focused sessions <br />
-              to practical skills, we <br />
-              helps you learn with <br />
+            <h2 className="text-[28px] min-[400px]:text-3xl sm:text-5xl lg:text-[56px] font-black text-[#111827] tracking-tight leading-[1.15] md:leading-[1.08] text-center px-1 sm:px-4">
+              From focused sessions <br className="hidden md:inline" />
+              to practical skills, we <br className="hidden md:inline" />
+              help you learn with <br className="hidden md:inline" />
               clarity and confidence.
             </h2>
+
+            {/* Bottom stickers & accent icons (clean non-overlapping cluster on mobile, absolute on md+) */}
+            <div className="flex flex-wrap items-center justify-center gap-2.5 mt-7 md:contents">
+              <div className="md:absolute md:top-[46%] md:left-6 md:-translate-y-1/2 h-9 w-9 md:h-13 md:w-13 rounded-full bg-[#0ea569] text-white flex items-center justify-center shadow-lg transform -rotate-12 select-none z-10 shrink-0">
+                <svg
+                  viewBox="0 0 24 24"
+                  className="w-5 h-5 md:w-7 md:h-7 text-white fill-none stroke-current stroke-3 stroke-linecap-round stroke-linejoin-round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+
+              <div className="md:absolute md:-bottom-6 md:left-14 rounded-full bg-white border border-neutral-200/90 text-neutral-800 px-3.5 md:px-5 py-1.5 md:py-2 text-xs md:text-sm font-semibold shadow-sm transform -rotate-3 select-none z-10">
+                Growth oriented
+              </div>
+
+              <div className="md:absolute md:-bottom-7 md:right-20 rounded-full bg-[#0ea569] text-white px-4 md:px-7 py-1.5 md:py-2.5 text-xs md:text-sm font-bold shadow-md select-none z-10">
+                Focused sessions
+              </div>
+
+              <div className="md:absolute md:top-[56%] md:right-6 md:-translate-y-1/2 h-10 w-10 md:h-16 md:w-16 rounded-full bg-[#1d61f2] text-white flex items-center justify-center shadow-lg transform rotate-6 select-none z-10 shrink-0">
+                <svg
+                  viewBox="0 0 24 24"
+                  className="w-5 h-5 md:w-8 md:h-8 text-white fill-none stroke-current stroke-2 stroke-linecap-round stroke-linejoin-round"
+                >
+                  <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2z" />
+                  <line x1="12" y1="2" x2="12" y2="4" strokeWidth="2.5" />
+                  <line x1="12" y1="20" x2="12" y2="22" strokeWidth="2.5" />
+                  <line
+                    x1="4.93"
+                    y1="4.93"
+                    x2="6.34"
+                    y2="6.34"
+                    strokeWidth="2.5"
+                  />
+                  <line
+                    x1="17.66"
+                    y1="17.66"
+                    x2="19.07"
+                    y2="19.07"
+                    strokeWidth="2.5"
+                  />
+                  <line x1="2" y1="12" x2="4" y2="12" strokeWidth="2.5" />
+                  <line x1="20" y1="12" x2="22" y2="12" strokeWidth="2.5" />
+                  <line
+                    x1="6.34"
+                    y1="17.66"
+                    x2="4.93"
+                    y2="19.07"
+                    strokeWidth="2.5"
+                  />
+                  <line
+                    x1="19.07"
+                    y1="4.93"
+                    x2="17.66"
+                    y2="6.34"
+                    strokeWidth="2.5"
+                  />
+                </svg>
+              </div>
+            </div>
           </div>
         </div>
       </div>
