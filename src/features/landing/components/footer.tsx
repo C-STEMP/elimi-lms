@@ -120,16 +120,16 @@ export const Footer: React.FC = () => {
         </div>
 
         <div className="relative z-10 mx-auto max-w-5xl">
-          <div className="mx-auto w-full max-w-195 px-4 grid grid-cols-3 gap-6 sm:gap-10 md:gap-14 text-center">
+          <div className="mx-auto w-full max-w-195 px-2 sm:px-4 grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-9 sm:gap-10 md:gap-14 text-center">
             <div className="flex flex-col items-center text-center">
-              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-5 sm:mb-6">
+              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-4 sm:mb-6">
                 Explore
               </h4>
-              <ul className="space-y-3 sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
+              <ul className="space-y-2.5 sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
                 <li>
                   <Link
                     href="#courses"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Courses
                   </Link>
@@ -137,7 +137,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#courses"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Learning Paths
                   </Link>
@@ -145,7 +145,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#courses"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Popular Classes
                   </Link>
@@ -153,7 +153,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#courses"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Categories
                   </Link>
@@ -161,7 +161,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="/certificates"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Certificates
                   </Link>
@@ -171,14 +171,14 @@ export const Footer: React.FC = () => {
 
             {/* Column 2: Resources */}
             <div className="flex flex-col items-center text-center">
-              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-5 sm:mb-6">
+              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-4 sm:mb-6">
                 Resources
               </h4>
-              <ul className="space-y-3 sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
+              <ul className="space-y-2.5 sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
                 <li>
                   <Link
                     href="#faqs"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     FAQ
                   </Link>
@@ -186,7 +186,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#faqs"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Help Center
                   </Link>
@@ -194,7 +194,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#features"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Learning Guide
                   </Link>
@@ -202,7 +202,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="/register"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Community
                   </Link>
@@ -211,15 +211,15 @@ export const Footer: React.FC = () => {
             </div>
 
             {/* Column 3: Company */}
-            <div className="flex flex-col items-center text-center">
-              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-5 sm:mb-6">
+            <div className="col-span-2 sm:col-span-1 border-t border-white/10 pt-7 sm:border-t-0 sm:pt-0 flex flex-col items-center text-center">
+              <h4 className="text-white/60 font-normal text-xs sm:text-sm mb-4 sm:mb-6">
                 Company
               </h4>
-              <ul className="space-y-3 sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
+              <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 sm:block sm:space-y-3.5 text-white font-medium text-sm sm:text-lg">
                 <li>
                   <Link
                     href="#"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     About Elimi
                   </Link>
@@ -227,7 +227,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Careers
                   </Link>
@@ -235,7 +235,7 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="#"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Partners
                   </Link>
@@ -243,15 +243,15 @@ export const Footer: React.FC = () => {
                 <li>
                   <Link
                     href="/privacy-policy"
-                    className="hover:text-white/80 transition-colors"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Privacy Policy
                   </Link>
                 </li>
                 <li>
                   <Link
-                    href="#"
-                    className="hover:text-white/80 transition-colors"
+                    href="/terms-of-service"
+                    className="hover:text-white/80 transition-colors whitespace-nowrap"
                   >
                     Terms of Service
                   </Link>
@@ -261,37 +261,37 @@ export const Footer: React.FC = () => {
           </div>
 
           {/* Subtitle & Social Icons Strip matching reference */}
-          <div className="mt-12 sm:mt-14 text-center">
-            <p className="text-xs sm:text-sm text-white/70 font-normal mb-5 sm:mb-6">
+          <div className="mt-10 sm:mt-14 border-t border-white/10 pt-8 sm:border-t-0 sm:pt-0 text-center">
+            <p className="text-xs sm:text-sm text-white/70 font-normal mb-5 sm:mb-6 max-w-xs sm:max-w-none mx-auto">
               Follow us on social media for updates, learning tips, and new
               courses.
             </p>
 
-            <div className="flex flex-wrap items-center justify-center gap-6 sm:gap-7 text-xs sm:text-sm text-white font-medium mb-8 sm:mb-10">
+            <div className="grid grid-cols-2 gap-x-8 gap-y-3.5 w-fit mx-auto sm:w-auto sm:flex sm:flex-wrap sm:items-center sm:justify-center sm:gap-7 text-xs sm:text-sm text-white font-medium mb-8 sm:mb-10">
               <Link
                 href="#"
-                className="flex items-center gap-2 hover:text-white/80 transition-colors"
+                className="flex items-center justify-center sm:justify-start gap-2 hover:text-white/80 transition-colors"
               >
                 <FiInstagram className="h-4 w-4" />
                 <span>Instagram</span>
               </Link>
               <Link
                 href="#"
-                className="flex items-center gap-2 hover:text-white/80 transition-colors"
+                className="flex items-center justify-center sm:justify-start gap-2 hover:text-white/80 transition-colors"
               >
                 <FaLinkedin className="h-4 w-4" />
                 <span>Linkedin</span>
               </Link>
               <Link
                 href="#"
-                className="flex items-center gap-2 hover:text-white/80 transition-colors"
+                className="flex items-center justify-center sm:justify-start gap-2 hover:text-white/80 transition-colors"
               >
                 <FaFacebook className="h-4 w-4" />
                 <span>Facebook</span>
               </Link>
               <Link
                 href="#"
-                className="flex items-center gap-2 hover:text-white/80 transition-colors"
+                className="flex items-center justify-center sm:justify-start gap-2 hover:text-white/80 transition-colors"
               >
                 <FaXTwitter className="h-3.5 w-3.5" />
                 <span>Twitter</span>
@@ -305,7 +305,7 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* FULL ELIMI LOGO WATERMARK - TIGHT UNDER COPYRIGHT AND CUT OFF AT BOTTOM */}
-        <div className="pointer-events-none select-none text-center mt-3 sm:mt-4 overflow-hidden flex justify-center -mb-8 sm:-mb-14 md:-mb-20">
+        <div className="pointer-events-none select-none text-center mt-6 sm:mt-4 overflow-hidden flex justify-center -mb-4 sm:-mb-14 md:-mb-20">
           <Image
             src="/elimi-logo-tight.svg"
             alt="Elimi Logo Watermark"
