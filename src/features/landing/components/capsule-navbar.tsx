@@ -45,42 +45,47 @@ export const CapsuleNavbar: React.FC = () => {
   return (
     <>
       {/* Floating White Capsule Pill Navbar - Compact & Centered */}
-      <div className="w-full relative z-30 pt-4 sm:pt-6 px-4">
-        <div className="mx-auto max-w-md sm:max-w-lg lg:max-w-xl rounded-full bg-white shadow-xl border border-white/80 px-4 sm:px-6 py-2.5 flex items-center justify-between transition-all">
+      <div className="w-full relative z-30 pt-4 sm:pt-6 px-3 sm:px-4">
+        <div className="mx-auto max-w-md sm:max-w-lg lg:max-w-xl rounded-full bg-white shadow-xl border border-white/80 px-3.5 sm:px-6 py-2 sm:py-2.5 flex items-center justify-between gap-2 transition-all">
           {/* Left: Menu Button */}
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
-            className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-neutral-800 hover:text-primary-solid transition-colors py-1 px-1 rounded-lg focus:outline-none"
+            className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-neutral-800 hover:text-primary-solid transition-colors py-1 px-1 rounded-lg focus:outline-none shrink-0"
             aria-label="Open Navigation Menu"
           >
             <HiMenu className="h-5 w-5 text-neutral-800" />
-            <span className="font-semibold text-xs sm:text-sm">Menu</span>
+            <span className="hidden sm:inline font-semibold text-xs sm:text-sm">
+              Menu
+            </span>
           </button>
 
           {/* Center: Elimi Logo */}
-          <Link href="/" className="flex items-center gap-2">
+          <Link
+            href="/"
+            className="flex items-center shrink-0 overflow-hidden"
+          >
             <Image
               src={ASSETS_URL.logoIcon2}
               alt="Elimi Logo"
-              width={86}
-              height={50}
-              className="h-10 w-auto object-contain"
+              width={92}
+              height={52}
+              className="h-13 sm:h-10 -my-2 -mx-3 sm:my-0 sm:mx-0 w-auto object-contain"
               priority
             />
           </Link>
 
           {/* Right: Login & Join with us */}
-          <div className="flex items-center gap-2 sm:gap-3">
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
             <Link
               href="/login"
-              className="text-xs sm:text-sm font-semibold text-neutral-800 hover:text-primary-solid transition-colors px-1 sm:px-2"
+              className="text-xs sm:text-sm font-semibold text-neutral-800 hover:text-primary-solid transition-colors px-1 sm:px-2 whitespace-nowrap"
             >
               Login
             </Link>
             <Link
               href="/register"
-              className="rounded-full bg-primary-solid hover:bg-primary-hover text-white px-4 sm:px-5 py-2 text-xs sm:text-sm font-bold shadow-sm transition-all active:scale-95 whitespace-nowrap"
+              className="rounded-full bg-primary-solid hover:bg-primary-hover text-white px-3 sm:px-5 py-1.5 sm:py-2 text-xs sm:text-sm font-bold shadow-sm transition-all active:scale-95 whitespace-nowrap"
             >
               Join with us
             </Link>
